@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        height: 100px;
+        min-width: 100px;
+        background-color: bisque;
+        border: 1px solid black;
+      }
+
+      .gridbox {
+        border: 1px solid;
+        padding: 1rem;
+        background-color: cadetblue;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        /* grid-template-areas: 
+        "nine nine five five"
+        "one two three ."
+        "eight six six four "
+        "seven seven . ."; */
+        /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .box.one {
+        height: 150px;
+      }
+
+      /*   .one {
+        grid-area: one;
+      }
+
+      .two {
+        grid-area: two;
+      }
+
+      .three {
+        grid-area: three;
+      }
+
+      .four {
+        grid-area: four;
+      }
+
+      .five {
+        grid-area: five;
+      }
+
+      .six {
+        grid-area: six;
+      }
+
+      .seven {
+        grid-area: seven;
+      }
+
+      .eight {
+        grid-area: eight;
+      }
+
+      .nine {
+        grid-area: nine;
+      } */
+
+      .gridbox {
+        grid-template-columns: 1fr;
+      }
+
+      /* tablet size */
+      @media (min-width: 481px) and (max-width: 768px) {
+        .gridbox {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      /* large tablet size */
+      @media (min-width: 769px) and (max-width: 1200px) {
+        .gridbox {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+
+        .box {
+          font-size: 2rem;
+          background-color: chocolate;
+        }
+      }
+
+      /* desktop size */
+      @media (min-width: 1200px) {
+        .gridbox {
+          grid-template-columns: repeat(4, 1fr);
+        }
+
+        .box {
+          font-size: 3rem;
+          background-color: azure;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gridbox">
+      <div class="box one">Box1</div>
+      <div class="box two">Box2</div>
+      <div class="box three">Box3</div>
+      <div class="box four">Box4</div>
+      <div class="box five">Box5</div>
+      <div class="box six">Box6</div>
+      <div class="box seven">Box7</div>
+      <div class="box eight">Box8</div>
+      <div class="box nine">Box9</div>
+    </div>
+  </body>
+</html>
